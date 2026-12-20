@@ -14,8 +14,9 @@ Submit a Pull Request following the [instructions below](#how-to-submit-to-the-l
 
 DAB captures **four core properties** of real-world enterprise data workloads across industries:
 
-*  **Multi-database integration**
-*  **Ill-formatted key joins**
+*  *
+*  **Ill
+
 *  **Unstructured text transformation**
 *  **Domain knowledge**
 
@@ -29,7 +30,7 @@ Unlike prior SQL-only or single-database benchmarks, DAB stresses agents under *
 
 <sub>**Tuned prompt** ✓ = the up-front prompt is DAB-specific, built from a close study of DAB's task conventions (domain rules, parsing and interpretation choices, and expected answer shapes).</sub>
 
-<sub>**Hints** ✓ = used `db_description_withhint.txt`.</sub>
+<sub>**Hints** ✓  `db_description_withhint.txt`.</sub>
 
 | <sub>Rank</sub> | <sub>Model</sub> | <sub>Tuned prompt</sub> | <sub>Pass@1 ¹</sub> | <sub>Trials</sub> | <sub>Hints</sub> | <sub>Date</sub> | <sub>Submission</sub> |
 | --- | --- | --- | --- | --- | --- | --- | --- |
