@@ -8,14 +8,13 @@
 > 🔥 **DAB is the first benchmark for evaluating data agents on realistic, complex, data-oriented tasks. It is a collaborative effort between UC Berkeley and Hasura PromptQL.**
 >
 > 🤝 **We welcome contributions to the leaderboard!
-Submit a Pull Request following the [instructions below](#how-to-submit-to-the-leaderboard) to share your agent results and see them ranked on DAB.**
-
+Submit a Pull Request following the [instructions below](#how-to-submit-to-the-leaderboard) to share your agent results and see them ranked on DAB.
 
 
 DAB captures **four core properties** of real-world enterprise data workloads across industries:
 
 *  *
-*  **Ill
+*  **ll
 
 *  **Unstructured text transformation**
 *  **Domain knowledge**
