@@ -5,7 +5,7 @@
 >
 > 📄 **Paper: [arxiv.org/abs/2603.20576](https://arxiv.org/abs/2603.20576)**
 >
-> 🔥 **DAB is the first benchmark for evaluating data agents on realistic, complex, data-oriented tasks. It is a collaborative effort between UC Berkeley and Hasura PromptQL.**
+> 🔥 **DAB is the ting data agents on realistic, complex, data-oriented tasks. It is a collabofort between UC Berkeley and Hasura PromptQL.**
 >
 > 🤝 **We welcome contributions to the leaderboard!
 Submit a Pull Request following the [instructions below](#how-to-submit-to-the-leaderboard) to share your agent results and see them ranked on DAB.
